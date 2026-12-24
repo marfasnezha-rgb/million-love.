@@ -259,12 +259,15 @@
             container.innerHTML = '';
             
             q.options.forEach((opt, idx) => {
-                const btn = document.createElement('button');
-                btn.className = 'option-btn';
-                btn.innerText = opt;
-                btn.onclick = () => checkAnswer(idx);
-                container.appendChild(btn);
-            });
+    const btn = document.createElement('button');
+    btn.className = 'option-btn';
+    btn.blur();
+    btn.style.backgroundColor = '';
+    btn.style.color = '';
+    btn.innerText = opt;
+    btn.onclick = () => checkAnswer(idx);
+    container.appendChild(btn);
+});
         }
 
         function checkAnswer(idx) {
